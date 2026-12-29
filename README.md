@@ -21,14 +21,6 @@ Whether you're organizing daily tasks, tracking projects, planning deadlines, or
 - **Backup & Restore:** Export your data and restore your workspace when needed.
 - **Desktop App:** A dedicated macOS productivity experience powered by Electron.
 
-## 🖥️ Screenshots
-
-See how Kanban helps organize projects, tasks, and schedules.
-
-| Kanban Board | Calendar View |
-|---|---|
-| Add board screenshot here | Add calendar screenshot here |
-
 ## 📥 Download & Installation
 
 ### macOS
