@@ -24,7 +24,7 @@ Kanban is a desktop productivity application designed to help you organize tasks
 ### macOS
 
 1. Download the latest macOS release from the [Releases](../../releases) page.
-2. Open the downloaded `.app` file.
+2. Open the downloaded `.zip` file.
 3. Drag **Kanban** into your Applications folder.
 4. Launch Kanban from Applications.
 
